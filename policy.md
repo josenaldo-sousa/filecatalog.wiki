@@ -49,7 +49,7 @@ We may update this Privacy Policy to reflect changes in functionality or legal r
 
 If you have questions or concerns about this Privacy Policy, please contact us at:
 
-- **Email:** support@make-links.com
+- **Email:** josenaldo.feliciano@gmail.com
 
 ---
 
