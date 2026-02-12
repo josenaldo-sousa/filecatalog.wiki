@@ -1,7 +1,7 @@
 
 # File Catalog Privacy Policy
 
-_Last updated: February 11, 2026_
+_Last updated: February 12, 2026_
 
 File Catalog ("the App") respects your privacy. This Privacy Policy explains what information we collect, how we use it, and your rights regarding that data. By using the App, you agree to the practices described here.
 
@@ -19,11 +19,11 @@ The App is designed to work entirely on your device. We do not collect, transmit
 
 To provide its core functionality, the App may request the following permissions:
 
-- **Storage access:** Required to list, read, and manage files stored on your device. All operations occur locally, and no file contents are uploaded.
+- **All files access (MANAGE_EXTERNAL_STORAGE):** This permission grants the App broad access to all files on your device's shared storage. It is required to enable core features such as recursive folder scanning, advanced sorting, bulk operations across multiple file types, and comprehensive file management. The App uses this permission to read, list, and manage files entirely on your device—no file contents are ever uploaded to external servers. This is a special permission that must be granted through your system settings.
 - **Read media images (READ_MEDIA_IMAGES):** Needed to display and preview images stored on your device. The App only reads the files you select and does not copy or transmit them externally.
 - **Read media video (READ_MEDIA_VIDEO):** Needed to list and play videos saved on your device. Playback happens locally, and the App never uploads or shares video content.
 
-Permissions are optional. Denying a permission may limit related features, but the App will continue to function for permissible operations.
+The MANAGE_EXTERNAL_STORAGE permission is essential for the App to function as intended. Denying this permission will significantly limit the App's functionality. Other permissions are optional, and denying them may limit related features.
 
 ## 3. How We Use Information
 
@@ -37,9 +37,9 @@ We integrate **Google AdMob** to display banner advertisements. AdMob collects c
 
 We rely on the security features provided by your operating system. The App does not collect or transmit data, so there are no external databases or servers to protect.
 
-### Why We Do Not Use Storage Access Framework or MediaStore
+### Why We Require MANAGE_EXTERNAL_STORAGE Permission
 
-Currently, the App must interact with entire directories and media collections to power features such as recursive folder scanning, advanced sorting, and quick bulk operations that span mixed file types. The system Storage Access Framework and scoped MediaStore APIs impose granular, per-file selection flows that prevent these bulk operations. Because the App runs entirely offline and never copies data outside the device, using the legacy broad storage permission is necessary to deliver its core functionality. We periodically review platform guidance and will migrate to the recommended frameworks when they support these multi-file workflows without degrading user control.
+The App requests the MANAGE_EXTERNAL_STORAGE permission ("All files access") to interact with entire directories and media collections. This broad access is necessary to power features such as recursive folder scanning, advanced sorting, and quick bulk operations that span mixed file types across your device. The system Storage Access Framework and scoped MediaStore APIs impose granular, per-file selection flows that prevent these bulk operations and would significantly degrade the user experience. Because the App runs entirely offline and never copies data outside the device, using this comprehensive storage permission is necessary to deliver its core file management functionality. We periodically review platform guidance and will migrate to more restrictive frameworks when they support these multi-file workflows without degrading user control.
 
 ## 6. Children’s Privacy
 
